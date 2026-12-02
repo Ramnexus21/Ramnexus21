@@ -1,124 +1,114 @@
 <div align="center">
 
-# Ram Prasad
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:bc8cff&height=170&section=header&text=Ram%20Prasad&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Backend%20Developer%20%7C%20ML%20Enthusiast&descSize=16&descAlignY=60" width="100%" alt="Ram Prasad"/>
 
-### AI Engineer | Backend Developer | ML Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Systems;Exploring+LLMs+and+Agentic+AI;Developing+Scalable+Backend+Systems;Turning+Ideas+Into+Real+Applications" alt="Typing SVG"/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Systems;Exploring+LLMs+and+Agentic+AI;Developing+Scalable+Backend+Systems;Turning+Ideas+Into+Real+Applications)
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramnexus21)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ram-prasad-688698310/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/victorX123/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ramprasad_93)
+[![GitHub](https://img.shields.io/badge/GitHub-Ramnexus21-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramnexus21)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ram%20Prasad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ram-prasad-688698310/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-victorX123-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/victorX123/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-ramprasad__93-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ramprasad_93)
+
+<br/>
+
+<img src="./assets/terminal.svg" alt="Ram Prasad - terminal identity" width="900"/>
 
 </div>
 
----
-
-## Terminal Identity
-
-```text
-                             ~~--~~~~
-                   ~~+~~===~==~----;,,;~+
-                 ~~~~~~--~~~-----;;;,;;;-~
-                 ---=~=~~---;,,;--;;;;;;-;;=
-               -;,~---,,;;;;;;-~--;;,,;,,,,;;
-            ---;,~-,;;--~~-,;---~~-;,,,,;,,,,;
-         ;-;;,,-----=====~;-~-;-=~;--;;;:,,,:,;~
-        ~,;,,;,;-~=+--~=~---,,;;-~=+**??-:::,:,;           ram@github
-        =,:,,,-~=+=;-----;,,;;~=*?SSS%%%?+,:,,;            ----------------------------------
-         ;:;;-~=*=,~-;,,,,,;~=*%S####S%%%%*,;;             Role        : AI Engineer | Backend Developer
-         ;,;-==+*~,:,,,::,-=+?S%SS%????*?%%~;-             Education   : B.Tech IT @ RGIPT (2024-2028)
-          +~~=-:~+=;~==~~~---~~~----~======-;              Focus       : GenAI, LLMs, Agentic AI
-          ;;~**-**+~=~-=~=+~,~,,~-;;-~=+??~;:              Languages   : Python, C++, C, JavaScript
-         +*~+%%=%%???==+=++~+S%:+=--~++~====-+             AI/ML       : PyTorch, TensorFlow, OpenCV, HF
-         ??=+????SSSS%%S%**=S##==%%%%%S%%%?~*+             Backend     : FastAPI, PostgreSQL, Redis, Docker
-         *=?+??S??SSSSSS%+=S###S~*%S#SSSSS**=%             Fine-tuning : LoRA, QLoRA, DPO (Unsloth, TRL)
-          *?+*?%SS%?+==~-S?=*??=+%-=*?****%?=?             Community   : CP Head, GFG Student Chapter RGIPT
-          %%+*+*%%%%?**??*~=~-~-;+%+~+??%??*%*
-           *=+==++*+~~+***+=+**+====~-*??*++%              Codeforces  : Pupil (1210)
-             ++**++=;,,-~-~~+~+=+;,;,,-+*+*                CodeChef    : 2-Star (1431)
-             ++**+++==*++*%SSSSS%?==+~~+***                DSA         : 800+ problems solved
-              +++=+==+?%++=~~~~~~=*??++++++
-              ======+*??%%?*+=+?%%%??*++==                 GitHub      : Ramnexus21
-               ~---~=+*?%S%S%%%SS%%??+=~-                  LinkedIn    : ram-prasad-688698310
-               *+=-;;-~=++=+++++++==~~-                    LeetCode    : victorX123
-              *????+~-;-;;,;,,,,;;;;;=                     Status      : Building & Learning
-             +*?%%%?*==~~~;,::,,;;~+**
-          ~;-+*%SSS%?++=~=~~--;-==+***
-   ==-;;,,;;;-*%SSSS%?*++======++++*?*
-~-------;,;,,,,-*%S%%%%%%%%?*+++++*??*
---~-~-----;;;;;;,;~+?%%%%%%????????***:,;
--------------;;;;;;;,;~+?%%?**********,,,,,;-
--~-~-~--------;--;--;;;;;-=+*+++**+==;,,,,,,;;;;~
-~~~~~~~------------;---;;;;;;;;;;;;;;;;;;,,,,;;;;;;-=
-```
-
----
+<br/>
 
 ## About Me
 
 I'm a B.Tech Information Technology student at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**, focused on building intelligent applications, scalable backend systems, and solving challenging engineering problems.
 
-- Exploring Generative AI, LLMs, RAG, and Agentic AI
-- Building backend applications with FastAPI and PostgreSQL
-- Interested in QLoRA, DPO, LLM evaluation, and inference optimization
-- 800+ Data Structures and Algorithms problems solved
-- Competitive Programming Head at the GFG Student Chapter, RGIPT
+- Exploring **Generative AI, LLMs, RAG, and Agentic AI**
+- Building backend applications with **FastAPI** and **PostgreSQL**
+- Interested in **QLoRA, DPO, LLM evaluation, and inference optimization**
+- **800+** DSA problems solved, Competitive Programming Head at the GFG Student Chapter, RGIPT
 
----
+<br/>
 
 ## Tech Stack
 
+<table>
+<tr>
+<td width="33%" valign="top">
+
 **Languages**
 
-![Languages](https://skillicons.dev/icons?i=python,cpp,c,js)
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js" alt="Languages"/>
 
-**AI / ML / Generative AI**
-
-![AI and ML](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)
-
-- LLM fine-tuning: LoRA, QLoRA, DPO
-- Frameworks: Unsloth, Hugging Face, TRL
-- Concepts: RAG, embeddings, vector search, AI agents
-- Models: Llama, Qwen, DeepSeek
-
-**Backend**
-
-![Backend](https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,redis,docker)
-
-- REST APIs and backend architecture
-- Authentication and database integration
-- SQLAlchemy and ORM
-- API integration and AI-powered applications
+<br/>
 
 **Tools & Platforms**
 
-![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode,postman)
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" alt="Tools"/>
 
----
+</td>
+<td width="33%" valign="top">
+
+**AI / ML / GenAI**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI and ML"/>
+
+- LLM fine-tuning: LoRA, QLoRA, DPO
+- Unsloth, Hugging Face, TRL
+- RAG, embeddings, vector search, agents
+- Llama, Qwen, DeepSeek
+
+</td>
+<td width="33%" valign="top">
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,redis,docker" alt="Backend"/>
+
+- REST APIs and backend architecture
+- Authentication and DB integration
+- SQLAlchemy and ORM
+- AI-powered application APIs
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ## Featured Projects
 
-### Agentic Trading Bot
-An AI-powered trading assistant combining LLM reasoning with financial data and external research tools.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Integrated DeepSeek-R1 through Groq
+### Agentic Trading Bot
+AI trading assistant combining LLM reasoning with market data and research tools.
+
+- DeepSeek-R1 via Groq
 - Pinecone for vector search and memory
-- Polygon for market data, Tavily for research
-- FastAPI backend with a Streamlit interface
+- Polygon (market data) and Tavily (research)
+- FastAPI backend, Streamlit interface
 
 `Python` `FastAPI` `Pinecone` `Groq` `Polygon` `Tavily`
 
-### Indian Tax Law AI Assistant
-An LLM-based question-answering system focused on Indian tax law.
+</td>
+<td width="50%" valign="top">
 
-- Fine-tuned Llama 3.1 8B using QLoRA and Unsloth
+### Indian Tax Law AI Assistant
+LLM-based Q&A system for Indian tax law.
+
+- Llama 3.1 8B fine-tuned with QLoRA and Unsloth
 - Explored Direct Preference Optimization (DPO)
-- Integrated Retrieval-Augmented Generation (RAG)
-- Local inference and application components
+- Retrieval-Augmented Generation (RAG)
+- Local inference and app components
 
 `Python` `Llama 3.1` `Unsloth` `QLoRA` `DPO` `RAG` `FastAPI` `Ollama`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### LSTM Time Series Forecasting
 LSTM-based forecasting model.
@@ -129,8 +119,11 @@ LSTM-based forecasting model.
 
 `Python` `TensorFlow` `LSTM` `NumPy` `Pandas`
 
+</td>
+<td width="50%" valign="top">
+
 ### Inventory Management System
-Full-stack inventory app with REST APIs, database integration, and a React frontend.
+Full-stack inventory app.
 
 - FastAPI REST APIs
 - PostgreSQL with SQLAlchemy
@@ -140,35 +133,43 @@ Full-stack inventory app with REST APIs, database integration, and a React front
 
 [View on GitHub](https://github.com/Ramnexus21/inventory-management-system)
 
----
+</td>
+</tr>
+</table>
+
+<br/>
 
 ## Achievements
 
-- **800+** Data Structures and Algorithms problems solved
-- **JEE Advanced:** AIR 20,000 among 1.8L+ qualified candidates
-- **Codeforces:** Pupil, rating 1210
-- **CodeChef:** 2-Star, rating 1431
-- **Competitive Programming Head**, GFG Student Chapter, RGIPT
+| | |
+|:--|:--|
+| **DSA** | 800+ problems solved |
+| **JEE Advanced** | AIR 20,000 among 1.8L+ qualified candidates |
+| **Codeforces** | Pupil, rating 1210 |
+| **CodeChef** | 2-Star, rating 1431 |
+| **Leadership** | Competitive Programming Head, GFG Student Chapter, RGIPT |
 
----
+<br/>
 
 ## GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ramnexus21&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ramnexus21&layout=compact&theme=github_dark&hide_border=true)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ramnexus21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&rank_icon=github" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramnexus21&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top Languages"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Ramnexus21&theme=github-dark-blue&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=Ramnexus21&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=bc8cff&currStreakLabel=58a6ff" alt="GitHub Streak"/>
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Ramnexus21/Ramnexus21/output/github-contribution-grid-snake-dark.svg)
+<img src="https://raw.githubusercontent.com/Ramnexus21/Ramnexus21/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
 *Building, learning, and improving one commit at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bc8cff,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt=""/>
 
 </div>
