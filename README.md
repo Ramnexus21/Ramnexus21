@@ -145,7 +145,7 @@ Full-stack inventory app.
 |:--|:--|
 | **DSA** | 800+ problems solved |
 | **JEE Advanced** | AIR 20,000 among 1.8L+ qualified candidates |
-| **Codeforces** | Pupil, rating 1210 |
+| **Codeforces** | Pupil, rating 1237 |
 | **CodeChef** | 2-Star, rating 1431 |
 | **Leadership** | Competitive Programming Head, GFG Student Chapter, RGIPT |
 
